@@ -190,3 +190,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .confete{position:fixed;top:-20px;width:10px;height:14px;border-radius:3px;z-index:99;pointer-events:none;animation:cai 1.6s ease-in forwards}
 @keyframes cai{to{transform:translateY(105vh) rotate(720deg);opacity:.6}}
 @media(max-width:560px){.marca{font-size:0;gap:0}.marca img{height:22px}.menu .btn{padding:10px 12px;font-size:12px}}
+
+.fala-mundo{display:inline-block;background:#fff;color:var(--azul);padding:0 .16em;border-radius:.18em;transform:rotate(-2deg);box-shadow:0 .08em 0 var(--azul-sombra)}
+.destinos-mini{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.destinos-mini span{background:rgba(255,255,255,.18);border:2px solid rgba(255,255,255,.35);border-radius:14px;padding:8px 14px;font-weight:900;font-size:15px}
+#mundo .foto-hero .moldura img{object-position:50% 50%}

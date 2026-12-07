@@ -13,7 +13,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
 
@@ -120,7 +120,7 @@
   </div>
 </section>
 
-<section class="fundo-azul" id="porque">
+<section id="porque">
   <div class="wrap">
     <p class="selo">Pelo lado do Duo</p>
     <h2>O Duo ensina vários idiomas. O Vascon fala vários idiomas.</h2>
@@ -192,17 +192,25 @@
   </div>
 </section>
 
-<section id="mundo">
+<section class="fundo-azul" id="mundo" style="overflow:hidden">
   <div class="wrap split">
     <div>
       <p class="selo">E tem mais em 2027</p>
-      <h2>Vascon <span class="mark">pelo mundo.</span></h2>
+      <h2 style="font-size:clamp(40px,6vw,76px)">Vascon <span class="fala-mundo">pelo mundo.</span></h2>
       <p class="lead">Ele vai fazer intercâmbio em Londres, França, Alemanha e Itália para mostrar que estudar fora não é para poucos. Cada viagem começa num idioma, e o Duo pode ser a preparação de todas elas.</p>
+      <div class="destinos-mini">
+        <span>🇬🇧 Londres</span><span>🇫🇷 França</span><span>🇩🇪 Alemanha</span><span>🇮🇹 Itália</span>
+      </div>
       <div style="margin-top:28px;display:flex;gap:12px;flex-wrap:wrap">
-        <a class="btn verde" href="mundo.html">Ver como o Duo entra</a>
+        <a class="btn branco" href="mundo.html" style="color:var(--azul-esc)">Ver como o Duo entra →</a>
       </div>
     </div>
-    <div class="foto reveal"><img src="praia-orla.webp" alt="Vascon na orla do Rio"></div>
+    <div class="foto-hero">
+      <div class="moldura" style="box-shadow:0 14px 0 var(--azul-sombra)"><img src="praia-orla.webp" alt="Vascon na orla do Rio"></div>
+      <span class="bolha b1">Hello, London!</span>
+      <span class="bolha b2">Bonjour, Paris !</span>
+      <span class="bolha b4">Ciao, Roma!</span>
+    </div>
   </div>
 </section>
 
