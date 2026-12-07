@@ -13,14 +13,15 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
 
 <nav class="top" id="nav">
   <div class="wrap">
     <a class="marca" href="#topo"><img src="duolingo-logo-branco.png" alt="Duolingo"><span class="x">×</span> Vascon</a>
-    <div class="menu">
+    <button class="burger" id="burger" type="button" aria-label="Abrir menu" aria-expanded="false"><i></i><i></i><i></i></button>
+    <div class="menu" id="menu">
       <a href="#ideia">A ideia</a>
       <a href="#agora">Ideias pra agora</a>
       <a href="#pacotes">Pacotes</a>
@@ -67,14 +68,14 @@
       <p class="selo">Quem é</p>
       <h2>O <span class="mark">poliglota</span> do Rio.</h2>
       <p class="lead">Começou vendendo doce na praia e foi a comunicação que abriu as portas. Hoje ele para gringo no calçadão e puxa conversa no que vier: português, inglês, espanhol, francês, italiano e alemão.</p>
-      <div class="grid g3" style="margin-top:32px">
+      <div class="grid g3 numeros" style="margin-top:32px">
         <div class="card num-card reveal"><p class="n" data-conta="844" data-suf=" mil">844 mil</p><p>seguidores no Instagram e no TikTok</p></div>
         <div class="card num-card reveal d1"><p class="n" data-conta="7.8" data-suf=" mi">7,8 mi</p><p>views em 30 dias</p></div>
         <div class="card num-card reveal d2"><p class="n" data-conta="6" data-suf="">6</p><p>idiomas em que ele se comunica</p></div>
       </div>
       <p class="small" style="margin-top:16px">7 em cada 10 seguidores têm entre 25 e 44 anos. Números de 17/11/2026, a partir dos dados das redes (4,2 mi de views no Instagram e 3,6 mi no TikTok).</p>
     </div>
-    <div class="foto reveal"><img src="praia-sorriso.webp" alt="Vascon sorrindo durante entrevista na praia"></div>
+    <div class="foto reveal some-mobile"><img src="praia-sorriso.webp" alt="Vascon sorrindo durante entrevista na praia"></div>
   </div>
 </section>
 
@@ -85,7 +86,7 @@
       <h2 style="font-size:clamp(40px,6vw,80px)">O Vascon já é de casa.</h2>
       <p class="lead" style="color:var(--eel)">O público dele já viu o Vascon com o Duolingo duas vezes. Agora, em vez de mais uma publi solta, a proposta é uma temporada inteira: evolução real, o app como método e a rua como prova.</p>
     </div>
-    <div class="grid" style="gap:16px">
+    <div class="grid deslize" style="gap:16px">
       <div class="card reveal"><span class="tag">2 entregas</span><h3>Parceria que já rodou</h3><p>A marca conversa com o que ele faz todo dia: puxar papo com o mundo.</p></div>
       <div class="card reveal d1"><span class="tag azul">O próximo nível</span><h3>De publi para temporada</h3><p>Uma série com começo, meio e fim, que o público acompanha e torce para ele não perder a ofensiva.</p></div>
     </div>
@@ -111,7 +112,7 @@
     <p class="selo">A conversa já está no feed</p>
     <h2>Ele puxa papo na <span class="mark">língua de quem vem de fora.</span></h2>
     <p class="lead" style="margin-bottom:30px">Mais de 1,7 milhão de views só nestes quatro vídeos. É o momento que o Duolingo vende: quando a língua vira conversa de verdade.</p>
-    <div class="grid g4">
+    <div class="grid g4 deslize">
       <div class="reel reveal"><div class="thumb"><img src="reel-frances-praia.webp" alt="Reel em francês com um grupo de turistas na praia"><span class="idioma">🇫🇷 Francês</span><span class="views">▶ 810 mil</span></div><p>“Vocês falam francês?” com um grupo de gringas na praia</p></div>
       <div class="reel reveal d1"><div class="thumb"><img src="reel-frances-gringa.webp" alt="Reel com a turista que reconheceu o Vascon"><span class="idioma">🇫🇷 Francês</span><span class="views">▶ 676 mil</span></div><p>A gringa que reconheceu ele</p></div>
       <div class="reel reveal d2"><div class="thumb"><img src="reel-alemaes.webp" alt="Reel com uma família de alemães"><span class="idioma">🇩🇪 Alemão</span><span class="views">▶ 190 mil</span></div><p>Encontrei uma família de alemães</p></div>
@@ -125,7 +126,7 @@
     <p class="selo">Pelo lado do Duo</p>
     <h2>O Duo ensina vários idiomas. O Vascon fala vários idiomas.</h2>
     <p class="lead" style="margin-bottom:34px">O que a marca ganha quando o método vai para a rua:</p>
-    <div class="grid g4">
+    <div class="grid g4 deslize">
       <div class="card reveal"><div class="ico">🗣️</div><h3>A promessa provada</h3><p>Não é ator dizendo que funciona: é uma conversa real, com gente que fala a língua de nascença.</p></div>
       <div class="card reveal d1"><div class="ico">😂</div><h3>A voz da marca</h3><p>Humor, rua e conversa espontânea: o tom que o Duo já usa nas redes, no feed de um creator.</p></div>
       <div class="card reveal d2"><div class="ico">🎯</div><h3>Adulto que quer voltar</h3><p>Público de 25 a 44 anos, na idade de quem quer um idioma para viajar e crescer no trabalho.</p></div>
@@ -136,12 +137,12 @@
 
 <section id="ideia">
   <div class="wrap split rev">
-    <div class="foto reveal"><img src="praia-pergunta.webp" alt="Vascon fazendo uma pergunta a turistas na praia"></div>
+    <div class="foto reveal some-mobile"><img src="praia-pergunta.webp" alt="Vascon fazendo uma pergunta a turistas na praia"></div>
     <div>
       <p class="selo">A ideia · Fala, mundo.</p>
       <h2>Uma temporada por idioma, com <span class="mark">evolução real</span> na frente do público.</h2>
       <p class="lead">Ninguém aprende idioma para passar na prova. Aprende para pedir um café, fazer amigo, viajar, crescer no trabalho. O formato sugerido é o <b>Poliglota</b>: um idioma por mês, com o público escolhendo o próximo.</p>
-      <div class="grid g3" style="margin-top:26px">
+      <div class="grid g3 deslize" style="margin-top:26px">
         <div class="card reveal"><span class="tag">Parte do que sabe</span><p>Nada de começar do zero de mentira: a meta é ir além.</p></div>
         <div class="card reveal d1"><span class="tag azul">Estuda no Duo</span><p>O app como método mostrado na prática, sem promessa milagrosa.</p></div>
         <div class="card reveal d2"><span class="tag laranja">Fecha na rua</span><p>A prova é uma conversa com um falante nativo, de verdade.</p></div>
@@ -154,7 +155,7 @@
   <div class="wrap">
     <p class="selo">Como funciona um ciclo</p>
     <h2>Da lição no app à <span class="mark">conversa na rua.</span></h2>
-    <div class="trilha" style="margin-top:40px">
+    <div class="trilha deslize" style="margin-top:40px">
       <div class="passo reveal"><div class="bola">🎯</div><p class="quando">Semana 1</p><h3>O desafio</h3><p>Ele mostra o que já sabe e o que trava, define a meta e começa no Duolingo.</p><p class="fala">“Bora ver até onde eu chego?”</p></div>
       <div class="passo reveal d1"><div class="bola">📱</div><p class="quando">Semanas 2 e 3</p><h3>A rotina</h3><p>Check-ins nos Stories: lição, erro, palavra do dia e a ofensiva do dia.</p><p class="fala">“Hoje eu aprendi a pedir açaí.”</p></div>
       <div class="passo reveal d2"><div class="bola">🏖️</div><p class="quando">Semana 4</p><h3>A prova da rua</h3><p>Ele vai atrás de quem fala o idioma de nascença e encara a conversa.</p><p class="fala">“E se eu travar? Vira conteúdo.”</p></div>
@@ -168,7 +169,7 @@
     <p class="selo">Ideias pra agora · dez/26 a fev/27</p>
     <h2>Dá para começar <span class="mark">neste verão.</span></h2>
     <p class="lead" style="margin-bottom:34px">Antes da temporada, ações que aproveitam o fim de ano, o verão carioca cheio de turista e o Carnaval.</p>
-    <div class="grid g3">
+    <div class="grid g3 deslize">
       <div class="card reveal"><span class="tag roxo">Dezembro</span><h3>A retrospectiva do poliglota</h3><p>O Vascon reage à retrospectiva do ano no app e pergunta para gringos na praia quantos dias de ofensiva eles têm.</p><p class="fala">“Quantos dias você aguentou?”</p></div>
       <div class="card reveal d1"><span class="tag amarelo">31 de dezembro</span><h3>Feliz ano novo em todas as línguas</h3><p>Na virada em Copacabana, ele deseja feliz ano novo a turistas na língua de cada um e pergunta qual idioma vão aprender em 2027.</p><p class="fala">“Bonne année ! E aí, qual a meta?”</p></div>
       <div class="card reveal d2"><span class="tag">Janeiro</span><h3>A promessa pública</h3><p>Meta de ano novo assumida no feed: um idioma novo em 2027, com a ofensiva aberta para todo mundo cobrar nos comentários.</p><p class="fala">“Se eu perder a ofensiva, vocês escolhem o castigo.”</p></div>
@@ -183,7 +184,7 @@
   <div class="wrap">
     <p class="selo">Pacotes</p>
     <h2>Escolha o tamanho <span class="mark">da conversa.</span></h2>
-    <div class="grid g3" style="margin-top:30px">
+    <div class="grid g3 deslize" style="margin-top:30px">
       <div class="card pacote reveal"><span class="tag azul">Desafio</span><h3>Um idioma, 30 dias</h3><p>Para uma campanha pontual, como a meta de ano novo.</p><ul><li>Reel de abertura</li><li>Check-ins semanais nos Stories</li><li>Reel final com a prova da rua</li><li>Link ou cupom exclusivo</li></ul></div>
       <div class="card pacote reveal d1"><span class="tag laranja">Temporada</span><h3>Três meses de idioma</h3><p>Para construir marca: o público acompanha a evolução de perto.</p><ul><li>Desafio completo + episódios extras</li><li>Quadro recorrente com o nome do Duo</li><li>Relatório mensal de resultados</li></ul></div>
       <div class="card cheio pacote reveal d2"><span class="tag">Poliglota · sugerido</span><h3>Um idioma por mês</h3><p>Para quem ensina vários idiomas, como o Duo.</p><ul><li>Um idioma novo a cada mês</li><li>Prova da rua em cada idioma</li><li>Série com assinatura do Duo</li><li>Embaixador ao longo do ano</li></ul></div>
@@ -218,7 +219,7 @@
   <div class="wrap">
     <p class="selo">Regras do jogo</p>
     <h2>Feito com vocês, do roteiro ao relatório.</h2>
-    <div class="grid g4" style="margin-top:26px">
+    <div class="grid g4 deslize" style="margin-top:26px">
       <div class="card reveal"><div class="ico">🤝</div><h3>Exclusividade</h3><p>Uma marca de idiomas por temporada enquanto a série estiver no ar.</p></div>
       <div class="card reveal d1"><div class="ico">✅</div><h3>Aprovação</h3><p>Roteiros e falas passam por vocês antes de ir ao ar.</p></div>
       <div class="card reveal d2"><div class="ico">📢</div><h3>Transparência</h3><p>Todo conteúdo identificado como publicidade, seguindo o CONAR.</p></div>
@@ -229,7 +230,7 @@
 
 <section class="fundo-verde" id="contato">
   <div class="wrap split rev">
-    <div class="foto reveal"><img src="praia-gringo.webp" alt="Vascon conversando com turistas estrangeiros na praia" style="box-shadow:0 10px 0 var(--verde-sombra)"></div>
+    <div class="foto reveal some-mobile"><img src="praia-gringo.webp" alt="Vascon conversando com turistas estrangeiros na praia" style="box-shadow:0 10px 0 var(--verde-sombra)"></div>
     <div>
       <p class="selo">Próximos passos</p>
       <h2>Qual idioma o Duo quer puxar em 2027?</h2>
@@ -251,7 +252,7 @@
   <div class="wrap"><span>Agência Brava · agbrava.com</span><span>Proposta preparada para o Duolingo · dezembro de 2026</span></div>
 </footer>
 
-<script src="site.js?v=2"></script>
+<script src="site.js?v=4"></script>
 <script>
 // mini lição
 const etapas=[

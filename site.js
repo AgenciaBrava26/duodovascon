@@ -12,3 +12,11 @@ if(para&&paraEl){paraEl.textContent='Preparado para '+para.replace(/[-_]+/g,' ')
 if(para){document.querySelectorAll('a[href^="mundo.html"],a[href^="index.html"]').forEach(a=>{const u=new URL(a.getAttribute('href'),location.href);u.searchParams.set('para',para);a.href=u.pathname.split('/').pop()+u.search+u.hash})}
 
 function confete(){const cores=['#58CC02','#1CB0F6','#FFC800','#FF9600','#CE82FF','#FF4B4B'];for(let n=0;n<28;n++){const c=document.createElement('i');c.className='confete';c.style.left=Math.random()*100+'vw';c.style.background=cores[n%cores.length];c.style.animationDelay=(Math.random()*.4)+'s';c.style.animationDuration=(1.2+Math.random()*.9)+'s';document.body.appendChild(c);setTimeout(()=>c.remove(),2600)}}
+
+// menu do celular
+const burger=document.getElementById('burger');
+if(burger){burger.addEventListener('click',()=>{const ab=nav.classList.toggle('aberto');burger.setAttribute('aria-expanded',ab)});
+ document.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('aberto');burger.setAttribute('aria-expanded','false')}))}
+
+// dica de deslizar nos carrosséis do celular
+document.querySelectorAll('.deslize').forEach(el=>{const d=document.createElement('p');d.className='dica-deslize';d.textContent='Arraste para o lado';el.after(d)});

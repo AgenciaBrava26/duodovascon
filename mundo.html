@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=5">
 <style>
 .hero.azul{background:var(--azul)}
 .hero.azul .foto-hero .moldura{box-shadow:0 14px 0 var(--azul-sombra)}
@@ -45,7 +45,8 @@
 <nav class="top" id="nav">
   <div class="wrap">
     <a class="marca" href="index.html"><img src="duolingo-logo-branco.png" alt="Duolingo"><span class="x">×</span> Vascon</a>
-    <div class="menu">
+    <button class="burger" id="burger" type="button" aria-label="Abrir menu" aria-expanded="false"><i></i><i></i><i></i></button>
+    <div class="menu" id="menu">
       <a href="index.html">Fala, mundo.</a>
       <a href="#onde">Onde o Duo entra</a>
       <a href="#destinos">Destinos</a>
@@ -91,7 +92,7 @@
     <p class="selo">Onde o Duo entra</p>
     <h2>Do sonho à volta para casa, <span class="mark">com o idioma em dia.</span></h2>
     <p class="lead" style="margin-bottom:40px">Cada destino é uma série completa. O Duolingo acompanha os três momentos em que o idioma pesa:</p>
-    <div class="trilha">
+    <div class="trilha deslize">
       <div class="passo reveal"><div class="bola">📱</div><p class="quando">Antes da viagem</p><h3>A preparação</h3><p>Semanas antes de embarcar, ele começa o idioma do destino no Duo. A contagem regressiva vira ofensiva.</p><p class="fala">“Faltam 30 dias e eu ainda não sei pedir um croissant.”</p></div>
       <div class="passo reveal d1"><div class="bola">✈️</div><p class="quando">Semana 1</p><h3>A chegada</h3><p>O primeiro teste de verdade: aeroporto, metrô, a casa nova. O que ele aprendeu no app funciona lá fora?</p><p class="fala">“Bora ver se o Duo me salvou.”</p></div>
       <div class="passo reveal d2"><div class="bola">🗣️</div><p class="quando">Semanas 2 a 4</p><h3>A prova da rua lá fora</h3><p>O formato que viraliza no Rio, agora do outro lado: ele puxa conversa com quem é de lá, e a palavra do dia vem do app.</p><p class="fala">“Ninguém me avisou desse sotaque.”</p></div>
@@ -104,7 +105,7 @@
   <div class="wrap">
     <p class="selo">Os destinos</p>
     <h2>Quatro viagens, <span class="mark">quatro cursos no app.</span></h2>
-    <div class="grid g4" style="margin-top:30px">
+    <div class="grid g4 deslize" style="margin-top:30px">
       <a class="card destino d-uk reveal" href="https://londresdovascon.agbrava.com" target="_blank" rel="noopener"><span class="bandeira">🇬🇧</span><p class="ola">Hello!</p><p class="rota">Rio → Londres</p><h3>Vascon em Londres</h3><p>4 semanas estudando inglês.</p><p class="prep">No Duo: inglês</p><p class="ver">Ver o projeto →</p></a>
       <a class="card destino d-fr reveal d1" href="https://francadovascon.agbrava.com" target="_blank" rel="noopener"><span class="bandeira">🇫🇷</span><p class="ola">Bonjour !</p><p class="rota">Rio → França</p><h3>Vascon na França</h3><p>4 semanas estudando francês.</p><p class="prep">No Duo: francês</p><p class="ver">Ver o projeto →</p></a>
       <a class="card destino d-de reveal d2" href="https://alemanhadovascon.agbrava.com" target="_blank" rel="noopener"><span class="bandeira">🇩🇪</span><p class="ola">Hallo!</p><p class="rota">Rio → Alemanha</p><h3>Vascon na Alemanha</h3><p>4 semanas estudando alemão.</p><p class="prep">No Duo: alemão</p><p class="ver">Ver o projeto →</p></a>
@@ -130,7 +131,7 @@
   <div class="wrap">
     <p class="selo">Como participar</p>
     <h2>Um destino, a temporada <span class="mark">ou o ano inteiro.</span></h2>
-    <div class="grid g3" style="margin-top:30px">
+    <div class="grid g3 deslize" style="margin-top:30px">
       <div class="card pacote reveal"><span class="tag azul">Um destino</span><h3>O Duo prepara uma viagem</h3><p>O idioma de um país, da preparação à volta.</p><ul><li>Série de preparação antes de embarcar</li><li>Palavra do dia durante a viagem</li><li>Antes e depois com link do app</li></ul></div>
       <div class="card pacote reveal d1"><span class="tag laranja">A temporada</span><h3>Os quatro destinos</h3><p>O Duo como parceiro de idiomas do Vascon pelo mundo.</p><ul><li>Inglês, francês, alemão e italiano</li><li>A ofensiva atravessando as 4 viagens</li><li>Assinatura do Duo na série toda</li></ul></div>
       <div class="card cheio pacote reveal d2"><span class="tag">O ano inteiro · sugerido</span><h3>Fala, mundo. + Vascon pelo mundo</h3><p>No Rio, a temporada de idiomas. Lá fora, as viagens.</p><ul><li>Um idioma por mês no Rio</li><li>A prova da rua no Brasil e lá fora</li><li>Embaixador do Duo em 2027</li></ul></div>
@@ -141,7 +142,7 @@
 
 <section class="fundo-verde" id="contato">
   <div class="wrap split rev">
-    <div class="foto reveal"><img src="praia-gringo.webp" alt="Vascon conversando com turistas estrangeiros na praia" style="box-shadow:0 10px 0 var(--verde-sombra)"></div>
+    <div class="foto reveal some-mobile"><img src="praia-gringo.webp" alt="Vascon conversando com turistas estrangeiros na praia" style="box-shadow:0 10px 0 var(--verde-sombra)"></div>
     <div>
       <p class="selo">Próximos passos</p>
       <h2>Para onde o Duo leva o Vascon primeiro?</h2>
@@ -163,6 +164,6 @@
   <div class="wrap"><span>Agência Brava · agbrava.com</span><span>Proposta preparada para o Duolingo · dezembro de 2026</span></div>
 </footer>
 
-<script src="site.js?v=2"></script>
+<script src="site.js?v=4"></script>
 </body>
 </html>
