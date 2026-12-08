@@ -141,7 +141,7 @@
     <div>
       <p class="selo">A ideia · Fala, mundo.</p>
       <h2>Uma temporada por idioma, com <span class="mark">evolução real</span> na frente do público.</h2>
-      <p class="lead">Ninguém aprende idioma para passar na prova. Aprende para pedir um café, fazer amigo, viajar, crescer no trabalho. O formato sugerido é o <b>Poliglota</b>: um idioma por mês, com o público escolhendo o próximo.</p>
+      <p class="lead">Ninguém aprende idioma para passar na prova. Aprende para pedir um café, fazer amigo, viajar, crescer no trabalho. O formato sugerido é o <b>Poliglota</b>: um idioma por trimestre, ao longo de 2027, com o público escolhendo o próximo.</p>
       <div class="grid g3 deslize" style="margin-top:26px">
         <div class="card reveal"><span class="tag">Parte do que sabe</span><p>Nada de começar do zero de mentira: a meta é ir além.</p></div>
         <div class="card reveal d1"><span class="tag azul">Estuda no Duo</span><p>O app como método mostrado na prática, sem promessa milagrosa.</p></div>
@@ -185,9 +185,9 @@
     <p class="selo">Pacotes</p>
     <h2>Escolha o tamanho <span class="mark">da conversa.</span></h2>
     <div class="grid g3 deslize" style="margin-top:30px">
-      <div class="card pacote reveal"><span class="tag azul">Desafio</span><h3>Um idioma, 30 dias</h3><p>Para uma campanha pontual, como a meta de ano novo.</p><ul><li>Reel de abertura</li><li>Check-ins semanais nos Stories</li><li>Reel final com a prova da rua</li><li>Link ou cupom exclusivo</li></ul></div>
-      <div class="card pacote reveal d1"><span class="tag laranja">Temporada</span><h3>Três meses de idioma</h3><p>Para construir marca: o público acompanha a evolução de perto.</p><ul><li>Desafio completo + episódios extras</li><li>Quadro recorrente com o nome do Duo</li><li>Relatório mensal de resultados</li></ul></div>
-      <div class="card cheio pacote reveal d2"><span class="tag">Poliglota · sugerido</span><h3>Um idioma por mês</h3><p>Para quem ensina vários idiomas, como o Duo.</p><ul><li>Um idioma novo a cada mês</li><li>Prova da rua em cada idioma</li><li>Série com assinatura do Duo</li><li>Embaixador ao longo do ano</li></ul></div>
+      <div class="card pacote reveal"><span class="tag azul">3 meses</span><h3>Temporada · um idioma</h3><p>Do primeiro dia no Duo à prova da rua, em três episódios.</p><ul><li>1 Reels por mês: abertura, evolução e prova da rua</li><li>Check-in mensal nos Stories</li><li>Link ou cupom exclusivo</li></ul></div>
+      <div class="card pacote reveal d1"><span class="tag laranja">6 meses</span><h3>Meio ano · dois idiomas</h3><p>Um idioma por trimestre, com o público acompanhando a evolução.</p><ul><li>1 Reels por mês</li><li>Stories a cada 2 meses</li><li>Quadro recorrente com o nome do Duo</li><li>Relatório de resultados</li></ul></div>
+      <div class="card cheio pacote reveal d2"><span class="tag">1 ano · sugerido</span><h3>Poliglota · quatro idiomas</h3><p>Um idioma por trimestre, e o público escolhe o próximo.</p><ul><li>1 Reels por mês, o ano todo</li><li>Prova da rua em cada idioma</li><li>Stories a cada trimestre</li><li>Embaixador do Duo em 2027</li></ul></div>
     </div>
     <p class="small" style="margin-top:20px">Escopo e valores sob medida: mandamos a proposta com valores depois desta conversa. Exclusividade de categoria: uma marca de idiomas por temporada enquanto a série estiver no ar.</p>
   </div>
@@ -258,7 +258,7 @@
 const etapas=[
  {p:'Traduza a frase que o Vascon mais usa na praia:',f:'“Com licença, você fala inglês?”',ops:['Excuse me, do you speak English?','Excuse me, are you English?','Sorry, I speak English!'],c:0,ok:'Excelente! É assim que ele começa a conversa.'},
  {p:'E quando o gringo responde em francês?',f:'“Oui, je parle français !”',ops:['Ele está perdido no Rio','Ele fala francês','Ele quer um açaí'],c:1,ok:'Isso! Agora o Vascon troca de idioma na hora.'},
- {p:'Qual o próximo passo da temporada?',f:'Fala, mundo. × Duolingo',ops:['Mais uma publi solta','Um idioma por mês, com o Duo como método','Só stories'],c:1,ok:'Lição concluída! +30 XP. Bora fazer isso juntos?'}
+ {p:'Qual o próximo passo da temporada?',f:'Fala, mundo. × Duolingo',ops:['Mais uma publi solta','Um idioma por trimestre, com o Duo como método','Só stories'],c:1,ok:'Lição concluída! +30 XP. Bora fazer isso juntos?'}
 ];
 let i=0;const ops=document.getElementById('ops'),fb=document.getElementById('fb'),barra=document.getElementById('barra');
 function monta(){const e=etapas[i];document.getElementById('pergunta').textContent=e.p;document.getElementById('frase').textContent=e.f;fb.className='feedback';fb.textContent='';ops.replaceChildren();barra.style.width=(10+i*30)+'%';
