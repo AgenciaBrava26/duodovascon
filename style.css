@@ -280,3 +280,4 @@ nav.top.aberto .marca img{filter:brightness(0) saturate(100%) invert(56%) sepia(
 .preco s{display:block;font-size:15px;color:var(--cinza);font-weight:700}
 .card.cheio .preco{color:#fff!important}.card.cheio .preco s{color:rgba(255,255,255,.75)}
 .avulsos .card{padding:20px}.avulsos h3{font-size:18px}
+@media(min-width:861px){.trilha.t3{grid-template-columns:repeat(3,1fr)}}
