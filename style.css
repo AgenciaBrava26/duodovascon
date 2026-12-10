@@ -11,7 +11,7 @@ body{font-family:var(--f);color:var(--eel);background:var(--branco);-webkit-font
 img{display:block;max-width:100%}
 a{color:inherit}
 .wrap{width:min(1180px,92vw);margin:0 auto}
-section{padding:clamp(72px,9vw,120px) 0;position:relative}
+section{padding:clamp(52px,6vw,84px) 0;position:relative}
 h1,h2,h3{font-weight:900;letter-spacing:-.01em;line-height:1.08;color:inherit}
 h1{font-size:clamp(52px,8vw,112px);line-height:.95}
 h2{font-size:clamp(32px,4.4vw,56px);margin-bottom:18px;max-width:920px}
@@ -228,7 +228,7 @@ nav.top.aberto .burger i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
 }
 
 @media(max-width:700px){
-  section{padding:56px 0}
+  section{padding:44px 0}
   h2{font-size:clamp(28px,8vw,36px)}
   .lead{font-size:16px}
   p{font-size:16px}
