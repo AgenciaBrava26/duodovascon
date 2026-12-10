@@ -275,3 +275,8 @@ nav.top.aberto .burger i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
 @media(max-width:700px){.deslize>.card.cheio{order:-1}.hero .foto-hero{width:min(270px,72vw)}#mundo .foto-hero{width:min(260px,70vw);margin-top:8px}}
 nav.top.aberto .marca img{filter:brightness(0) saturate(100%) invert(56%) sepia(97%) saturate(1240%) hue-rotate(54deg) brightness(97%) contrast(101%)}
 @media(max-width:700px){.contagem{flex-wrap:nowrap;gap:8px}.contagem span{font-size:10px}}
+
+.preco{margin-top:auto;padding-top:14px;font-weight:900!important;font-size:clamp(26px,2.6vw,34px)!important;color:var(--verde-esc)!important;line-height:1.1}
+.preco s{display:block;font-size:15px;color:var(--cinza);font-weight:700}
+.card.cheio .preco{color:#fff!important}.card.cheio .preco s{color:rgba(255,255,255,.75)}
+.avulsos .card{padding:20px}.avulsos h3{font-size:18px}
